@@ -1,11 +1,5 @@
 const CACHE_NAME = "ramalin-v1";
-const urlsToCache = [
-  "/",
-  "/manifest.json",
-  "/offline.html",
-  "/icons/icon-192x192.png",
-  "/icons/icon-512x512.png",
-];
+const urlsToCache = ["/", "/manifest.json", "/offline.html"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
